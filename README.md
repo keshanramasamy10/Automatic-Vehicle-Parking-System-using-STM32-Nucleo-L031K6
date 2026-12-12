@@ -280,7 +280,7 @@ This makes it easy to understand and test the parking-control logic without requ
 
 ---
 
-## Expected Output
+## Output
 
 ### Initially – Both Slots Available
 
